@@ -1,0 +1,10 @@
+﻿Email,Nome,Cognome,"Confirmation time","Stato della lista","Stato Globale",Lista
+prova@example.com,Ada,Prova,"2025-01-10 10:00:00",subscribed,subscribed,Newsletter
+Altra@Example.com,Bo,"'=cmd","2025-01-11 10:00:00",subscribed,subscribed,Newsletter
+via@example.com,Ciro,Via,,subscribed,unsubscribed,Newsletter
+rimbalzo@example.com,,,,subscribed,bounced,Newsletter
+inattivo@example.com,,,,subscribed,inactive,Newsletter
+attesa@example.com,,,,unconfirmed,unconfirmed,Newsletter
+fuorilista@example.com,,,,unsubscribed,subscribed,Newsletter
+strano@example.com,,,,subscribed,boh,Newsletter
+non-una-email,,,,subscribed,subscribed,Newsletter

@@ -1,0 +1,34 @@
+#gifm-flow { display: flex; gap: 20px; align-items: flex-start; margin-top: 12px; }
+#gifm-canvas { flex: 0 0 380px; background: #f6f7f7; border: 1px solid #dcdcde; border-radius: 8px; padding: 16px; max-height: calc(100vh - 140px); overflow: auto; position: sticky; top: 44px; }
+#gifm-side { flex: 1; min-width: 0; background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 8px 20px 20px; }
+#gifm-side [hidden] { display: none; }
+.gifm-card { display: flex; gap: 8px; align-items: center; background: #fff; border: 1px solid #c3c4c7; border-left: 5px solid #787c82; border-radius: 6px; padding: 8px 10px; cursor: pointer; }
+.gifm-card.is-selected { border-color: #2271b1; box-shadow: 0 0 0 2px #2271b1; }
+.gifm-trigger { border-left-color: #1d2327; }
+.gifm-email { border-left-color: #2271b1; }
+.gifm-wait { border-left-color: #dba617; }
+.gifm-coupon { border-left-color: #00a32a; }
+.gifm-list { border-left-color: #8c5ab5; }
+.gifm-condition { border-left-color: #d63638; }
+.gifm-text { flex: 1; min-width: 0; }
+.gifm-text strong { display: block; font-size: 11px; text-transform: uppercase; color: #646970; }
+.gifm-text span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gifm-tools { display: flex; }
+.gifm-tools button { background: none; border: 0; cursor: pointer; color: #787c82; font-size: 15px; padding: 2px 5px; }
+.gifm-tools button:hover { color: #1d2327; }
+.gifm-plus { position: relative; text-align: center; padding: 6px 0; }
+.gifm-plus::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 2px solid #c3c4c7; }
+.gifm-add { position: relative; width: 24px; height: 24px; border-radius: 50%; border: 1px solid #2271b1; background: #fff; color: #2271b1; cursor: pointer; line-height: 1; font-size: 16px; }
+.gifm-menu { position: relative; display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; background: #fff; border: 1px solid #c3c4c7; border-radius: 6px; padding: 8px; margin-top: 6px; }
+.gifm-branches { margin: 6px 0 0 8px; }
+.gifm-branch { border-left: 3px solid; padding: 4px 0 4px 10px; margin-bottom: 8px; }
+.gifm-branch > em { font-style: normal; font-weight: 700; }
+.gifm-yes { border-color: #00a32a; }
+.gifm-no { border-color: #d63638; }
+.gifm-label { display: block; font-weight: 600; margin-bottom: 4px; }
+.gifm-bar { position: sticky; bottom: 0; background: #fff; border-top: 1px solid #dcdcde; padding: 10px 0; margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; z-index: 5; }
+@media (max-width: 1100px) {
+	#gifm-flow { flex-direction: column; }
+	#gifm-canvas { flex-basis: auto; width: 100%; box-sizing: border-box; position: static; max-height: none; }
+	#gifm-side { width: 100%; box-sizing: border-box; }
+}
